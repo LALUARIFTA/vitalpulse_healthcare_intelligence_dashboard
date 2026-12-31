@@ -1,5 +1,7 @@
 # VitalPulse Healthcare Intelligence Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 A responsive, frontend-only dashboard template for exploring patient records, appointments, and clinical reports. No account, server, or API key is needed to use the demo.
 
 [**Open the live demo**](https://laluarifta.github.io/vitalpulse_healthcare_intelligence_dashboard/) · [Use this template](https://github.com/LALUARIFTA/vitalpulse_healthcare_intelligence_dashboard/generate)
